@@ -124,11 +124,11 @@ const AddModal = ({ onAdded }) => {
           </div>
 
           <div className="formGroup">
-            <label htmlFor="admin-key">Admin Key</label>
+            <label htmlFor="admin-key">DB Password key</label>
             <input
               id="admin-key"
               type="password"
-              placeholder="Enter API_SECRET"
+              placeholder="Really thought i would let you access the db"
               value={adminKey}
               onChange={(e) => setAdminKey(e.target.value)}
               required
