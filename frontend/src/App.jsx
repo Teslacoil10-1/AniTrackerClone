@@ -3,6 +3,7 @@ import Grid from "../components/Grid"
 import Header from '../components/Header'
 import "./App.css"
 import AddModal from '../components/AddModal'
+import { useAnimeStore } from './stores/useAnimeStore'
 
 
 const animes = [
@@ -22,7 +23,7 @@ const animes = [
 
 const App = () => {
 
-  
+  const isModal = useAnimeStore((state) => state.isModalOpen)
 
   useEffect(() => {
     // will use soon for api
