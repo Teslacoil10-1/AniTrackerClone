@@ -1,12 +1,17 @@
-import React from 'react'
+import React from 'react';
+import './styles/card.css';
 
 const Card = ({ params }) => {
   return (
-    <>
-        <div>{params.name}</div>
-        <img src={params.image_uri} alt={params.name}></img>
-    </>
-  )
-}
+    <article className="animeCard">
+      <div className="imageWrapper">
+        <img src={params.image_uri} alt={params.name} loading="lazy" />
+      </div>
+      <div className="cardTitle" title={params.name}>
+        {params.name}
+      </div>
+    </article>
+  );
+};
 
-export default Card
+export default Card;

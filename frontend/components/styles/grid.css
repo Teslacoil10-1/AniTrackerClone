@@ -1,0 +1,20 @@
+.weebGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 20px;
+  background-color: #0a0a0a;
+  border: 1px solid #262626;
+  border-radius: 8px;
+  width: min(92vw, 1200px);
+  padding: 20px;
+  margin: 0 auto 40px auto;
+}
+
+
+@media (max-width: 480px) {
+  .weebGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    padding: 12px;
+  }
+}

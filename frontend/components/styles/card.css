@@ -1,0 +1,38 @@
+.animeCard {
+  display: flex;
+  flex-direction: column;
+  background-color: #121212;
+  border: 1px solid #262626;
+  border-radius: 6px;
+  overflow: hidden;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.animeCard:hover {
+  border-color: #737373;
+  transform: translateY(-2px);
+}
+
+.imageWrapper {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  background-color: #1a1a1a;
+  overflow: hidden;
+}
+
+.animeCard img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.cardTitle {
+  padding: 12px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #f5f5f5;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

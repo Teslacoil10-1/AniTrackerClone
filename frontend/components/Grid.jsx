@@ -1,16 +1,15 @@
-import React from 'react'
-import Card from './Card'
-
-
+import React from 'react';
+import Card from './Card';
+import './styles/grid.css';
 
 const Grid = ({ animes }) => {
   return (
-    <div className='weebGrid'>
-        {animes.map((anime) => {
-            return <Card key={anime.id}  params={anime}/>
-        })}
-    </div>
-  )
-}
+    <main className="weebGrid">
+      {animes.map((anime) => (
+        <Card key={anime.id} params={anime} />
+      ))}
+    </main>
+  );
+};
 
-export default Grid
+export default Grid;

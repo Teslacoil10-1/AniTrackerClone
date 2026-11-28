@@ -1,6 +1,12 @@
 * {
-  padding: none;
-  margin:none;
+  padding: 0;
+  margin: 0;
   box-sizing: border-box;
+  list-style-type: none;
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
+body {
+  background-color: #050505;
+}
