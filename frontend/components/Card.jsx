@@ -5,7 +5,7 @@ const Card = ({ params }) => {
   return (
     <article className="animeCard">
       <div className="imageWrapper">
-        <img src={params.image_uri} alt={params.name} loading="lazy" />
+        <img src={params.imageUri} alt={params.name} referrerPolicy="no-referrer" />
       </div>
       <div className="cardTitle" title={params.name}>
         {params.name}

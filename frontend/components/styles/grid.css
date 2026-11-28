@@ -1,6 +1,6 @@
 .weebGrid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
   gap: 20px;
   background-color: #0a0a0a;
   border: 1px solid #262626;
