@@ -1,0 +1,4 @@
+{
+    "cmake.sourceDirectory": "/home/nathanielw/Projects/aniTracker/backend",
+    "sonarlint.pathToCompileCommands": "${workspaceFolder}/backend/build/compile_commands.json"
+}

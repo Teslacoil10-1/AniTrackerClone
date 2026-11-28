@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/nathanielw/Projects/aniTracker/backend/build/cmake_install.cmake",
+		"/home/nathanielw/Projects/aniTracker/backend/build/_deps/crow-build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

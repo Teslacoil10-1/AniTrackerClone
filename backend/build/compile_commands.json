@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/nathanielw/Projects/aniTracker/backend/build",
+  "command": "/usr/bin/c++ -DASIO_STANDALONE -I/home/nathanielw/Projects/aniTracker/backend/build/_deps/crow-src/include -isystem /home/nathanielw/Projects/aniTracker/backend/build/_deps/asio-src/asio/include -isystem /usr/include/mongocxx/v_noabi -isystem /usr/include/bsoncxx/v_noabi -std=gnu++20 -o CMakeFiles/server.dir/main.cpp.o -c /home/nathanielw/Projects/aniTracker/backend/main.cpp",
+  "file": "/home/nathanielw/Projects/aniTracker/backend/main.cpp",
+  "output": "CMakeFiles/server.dir/main.cpp.o"
+}
+]
